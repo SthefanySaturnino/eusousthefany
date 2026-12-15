@@ -41,7 +41,6 @@
   src: url(fonts/caveat-brush-latin-400-normal.woff2) format("woff2");
 }
 
-/* layout: cabeçalho escuro, hero em moldura arredondada com mar em traço, sobre com foto oval, grade 3 colunas, rodapé escuro */
 :root {
   --bg: #f0f0f0;
   --fg: #171717;
@@ -479,34 +478,28 @@ h2 {
 }
 
 .cover {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   aspect-ratio: 345/253;
   padding: 0;
   overflow: hidden;
   border-radius: 12px;
-  background-color: #171717;
-  font:
-    800 30px/1.1 M,
-    sans-serif;
-  color: #171717;
+  background-color: #141414;
 }
 
 .cover img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
 dialog.proj .cover {
   aspect-ratio: 16/10;
   border-radius: 0 0 28px 28px;
-}
-
-dialog.proj .cover img {
-  object-fit: contain;
   padding: 12px;
 }
 
@@ -518,13 +511,13 @@ dialog.proj .cover img {
 }
 
 .c1 {
-  background-color: #121312;
+  background-color: #141414;
 }
 .c2 {
   background-color: #eef5f9;
 }
 .c3 {
-  background-color: #242424;
+  background-color: #171717;
 }
 
 .meta {
