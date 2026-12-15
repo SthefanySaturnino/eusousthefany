@@ -1,21 +1,18 @@
-# Portfólio
+# Portfólio — Sthefany Saturnino
 
-- `index.html`: textos e estrutura
-- `style.css`: cores (no começo, em `:root`), tamanhos e layout
-- `script.js`: frases animadas (lista `palavras`), filtros, janelas e acessibilidade
-- `fonts/`: fontes usadas pelo site
+Portfólio pessoal com apresentação, projetos (com filtro e janela de detalhes), currículo, contato e recursos de acessibilidade.
 
-## Editar
-Abra a pasta no VS Code e dê dois cliques em `index.html` para ver no navegador.
+## Estrutura do projeto
 
-## Colocar sua foto
-1. Salve a foto na pasta como `foto.jpg`.
-2. No `index.html`, procure `<div>SS</div>` dentro de `class="foto"` e troque por:
-   `<img src="foto.jpg" alt="Foto de Sthefany Saturnino">`
+- `index.html`: estrutura da página, seções e modais.
+- `style.css`: estilos, layout responsivo e ajustes visuais.
+- `script.js`: navegação, filtros de projetos, modais e painel de acessibilidade.
+- `images/`: imagens e logos dos projetos (`guimaraes.jpeg`, `logohidrapp.jpeg`, `logo-svg.svg`).
+- `fonts/`: fontes locais do projeto.
 
-## Publicar no GitHub Pages
-1. Crie um repositório novo e público, por exemplo `portfolio`.
-   Não use o `Meu-Portfolio`: o site tem um link para ele.
-2. Envie o conteúdo desta pasta (o `index.html` precisa ficar na raiz).
-3. Em Settings > Pages, escolha "Deploy from a branch", branch `main`, pasta `/ (root)`.
-4. O site fica em https://sthefanysaturnino.github.io/portfolio/
+## Como rodar
+
+Abra o `index.html` no navegador ou rode um servidor local simples:
+
+```bash
+npx serve .
