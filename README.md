@@ -1,5 +1,7 @@
 # Portfólio — Sthefany Saturnino
 
+> **Acesse o site online:** [https://sthefanysaturnino.github.io/eusousthefany/#inicio](https://sthefanysaturnino.github.io/eusousthefany/#inicio)
+
 Portfólio pessoal com apresentação, projetos (com filtro e janela de detalhes), currículo, contato e recursos de acessibilidade.
 
 ## Estrutura do projeto
@@ -10,7 +12,7 @@ Portfólio pessoal com apresentação, projetos (com filtro e janela de detalhes
 - `images/`: imagens e logos dos projetos (`guimaraes.jpeg`, `logohidrapp.jpeg`, `logo-svg.svg`).
 - `fonts/`: fontes locais do projeto.
 
-## Como rodar
+## Como rodar localmente
 
 Abra o `index.html` no navegador ou rode um servidor local simples:
 
